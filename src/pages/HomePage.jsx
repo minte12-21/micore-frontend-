@@ -519,7 +519,7 @@ export default function HomePage() {
                 <Instagram size={16} /> Instagram
               </a>
               <a
-                href="https://facebook.com/micore_solutions"
+                href="https://www.facebook.com/profile.php?id=100088805411105"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-link-item"
