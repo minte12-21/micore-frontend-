@@ -11,7 +11,7 @@ export default function AdminPage() {
     setError('');
 
     try {
-      const response = await fetch('/api/messages', {
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/messages`, {
         headers: { 'x-admin-key': password }
       });
 
@@ -30,7 +30,7 @@ export default function AdminPage() {
 
   const handleDelete = async (id) => {
     try {
-      const response = await fetch(`/api/messages/${id}`, {
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/messages/${id}`, {
         method: 'DELETE',
         headers: { 'x-admin-key': password }
       });
@@ -50,7 +50,7 @@ export default function AdminPage() {
     if (!confirmed) return;
 
     try {
-      const response = await fetch('/api/messages', {
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/messages`, {
         method: 'DELETE',
         headers: { 'x-admin-key': password }
       });
