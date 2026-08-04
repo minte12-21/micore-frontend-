@@ -302,11 +302,14 @@ export default function HomePage() {
               Meet the Founder
             </h2>
             <p className="about-text">
-              Welcome to Micore Solutions. My name is Mintesinot Mesfin. I
-              founded this company with a simple but powerful goal: to bridge
-              the gap between creative vision and technical execution. We
-              believe that every business, regardless of size, deserves a
-              premium digital presence that commands attention.
+              Welcome to Micore Solutions. My name is Mintesinot Mesfin — a
+              Computer Science student at Jimma University and a full-stack web
+              developer. As founder, I wear every hat here: from web development
+              and video editing to client relations and content strategy. I
+              started this company with one goal — to bridge the gap between
+              creative vision and technical execution, so businesses of every
+              size can have a premium digital presence that actually commands
+              attention.
             </p>
             <p className="about-text">
               Our small, dedicated team works directly with founders and
