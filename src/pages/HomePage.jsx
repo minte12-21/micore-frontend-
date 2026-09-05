@@ -11,13 +11,9 @@ import {
   Menu,
   X,
   Rocket,
-  Globe,
-  Palette,
-  Megaphone,
-  CheckCircle,
-  ExternalLink,
 } from "lucide-react";
 import ContactForm from "../components/ContactForm";
+import Portfolio from "../components/Portfolio";
 import founderImage from "../assets/founder.jpg";
 import ima from "../assets/ima.png";
 
@@ -72,27 +68,6 @@ export default function HomePage() {
     },
   ];
 
-  const portfolio = [
-    {
-      tag: 'Web Development',
-      title: 'coffee land hotel website with digital menu',
-      desc: 'A blazing-fast shopping experience featuring headless architecture and smooth glass-like interactions.',
-      icon: <Globe size={24} />
-    },
-    // {
-    //   tag: 'Branding & Identity',
-    //   title: 'Aero Dynamic Solutions',
-    //   desc: 'Complete rebranding package with style guidelines, custom patterns, and clean modern logos.',
-    //   icon: <Palette size={24} />
-    // },
-    // {
-    //   tag: 'Social Media Marketing',
-    //   title: 'Apex Fit Campaign',
-    //   desc: 'Designed target-specific ad campaigns for Facebook & Instagram, boosting conversion rates by 180%.',
-    //   icon: <Megaphone size={24} />
-    // }
-  ];
-
   return (
     <div>
       {/* Navigation */}
@@ -128,7 +103,11 @@ export default function HomePage() {
                 Services
               </a>
             </li>
-            {/* <li className="nav-item"><a href="#portfolio" onClick={closeMobileMenu}>Portfolio</a></li> */}
+            <li className="nav-item">
+              <a href="#portfolio" onClick={closeMobileMenu}>
+                Portfolio
+              </a>
+            </li>
             <li className="nav-item">
               <a href="#contact" onClick={closeMobileMenu}>
                 Contact
@@ -304,7 +283,8 @@ export default function HomePage() {
             <p className="about-text">
               Welcome to Micore Solutions. My name is Mintesinot Mesfin — a
               Computer Science student at Jimma University and a full-stack web
-              developer. As founder, I personally handle every step of the process—from web development and video editing to strategy and client communications. I
+              developer. As founder, I wear every hat here: from web development
+              and video editing to client relations and content strategy. I
               started this company with one goal — to bridge the gap between
               creative vision and technical execution, so businesses of every
               size can have a premium digital presence that actually commands
@@ -365,24 +345,22 @@ export default function HomePage() {
         style={{ scrollMarginTop: "100px" }}
       >
         <div className="container">
-          {/* <div className="section-header">
+          <div className="section-header">
             <span className="section-tagline">Selected Work</span>
-            <h2 className="section-title">Case Studies</h2>
-          </div> */}
+            <h2 className="section-title">Our Portfolio</h2>
+          </div>
 
-          <div className="portfolio-grid">
-            {portfolio.map((item, index) => (
-              <div key={index} className="portfolio-item">
-                <div className="portfolio-visual-container">
-                  <div className="portfolio-visual-content">{item.icon}</div>
-                </div>
-                <div className="portfolio-info">
-                  <span className="portfolio-tag">{item.tag}</span>
-                  <h3 className="portfolio-title">{item.title}</h3>
-                  <p className="portfolio-desc">{item.desc}</p>
-                </div>
-              </div>
-            ))}
+          <Portfolio />
+
+          <div className="portfolio-cta">
+            <a
+              href="https://t.me/micore_solutions"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-secondary"
+            >
+              View All Projects <Send size={16} />
+            </a>
           </div>
         </div>
       </section>
@@ -494,7 +472,9 @@ export default function HomePage() {
               <li>
                 <a href="#services">Services</a>
               </li>
-              {/* <li><a href="#portfolio">Portfolio</a></li> */}
+              <li>
+                <a href="#portfolio">Portfolio</a>
+              </li>
               <li>
                 <a href="#contact">Contact</a>
               </li>
