@@ -283,8 +283,7 @@ export default function HomePage() {
             <p className="about-text">
               Welcome to Micore Solutions. My name is Mintesinot Mesfin — a
               Computer Science student at Jimma University and a full-stack web
-              developer. As founder, I wear every hat here: from web development
-              and video editing to client relations and content strategy. I
+              developer. As a founder, I personally handle every step of the process—from web development and video editing to strategy and client communications.  I
               started this company with one goal — to bridge the gap between
               creative vision and technical execution, so businesses of every
               size can have a premium digital presence that actually commands
