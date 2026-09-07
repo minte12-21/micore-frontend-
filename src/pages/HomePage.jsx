@@ -388,10 +388,11 @@ export default function HomePage() {
                 <div className="detail-content">
                   <h4>Phone Numbers</h4>
                   <p>
-                    <a href="tel:+251976278922">+251 976 278 922</a>
+                    <a href="tel:+251988494571">+251 988 494 571</a>
                   </p>
                   <p>
-                    <a href="tel:+251988494571">+251 988 494 571</a>
+                    <a href="tel:+251976278922">+251 976 278 922</a>
+                    
                   </p>
                 </div>
               </div>
