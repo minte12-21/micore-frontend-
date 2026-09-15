@@ -329,7 +329,7 @@ export default function HomePage() {
             <a
               href="#contact"
               className="btn btn-primary"
-              style={{ flexShrink: 0 }}
+              style={{ flexShrink: 0, position: "relative", zIndex: 10 }}
             >
               Work With Us <Send size={16} />
             </a>
